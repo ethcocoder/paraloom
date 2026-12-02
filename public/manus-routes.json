@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Paraloom Home"},{"path":"/explore","title":"Explore the concept graph"},{"path":"/bridge","title":"Bridge Finder"},{"path":"/route","title":"Problem Router"},{"path":"/learn","title":"Learning Paths"},{"path":"/c/:slug","title":"Concept detail"}]}

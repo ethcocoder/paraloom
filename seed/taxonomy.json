@@ -1,0 +1,1888 @@
+{
+  "version": "0.2.0",
+  "description": "Starter concept graph for Paraloom, seeded from the Universal Compendium of Mathematics (Parts I-VIII, IX principles). Explanations are original text. All entries start as drafts pending two-person review.",
+  "principles": [
+    "algebra_geometry",
+    "local_global",
+    "symmetry_conservation",
+    "duality_transform",
+    "determinism_stochasticity"
+  ],
+  "concepts": [
+    {
+      "slug": "mathematical-logic",
+      "title": "Mathematical logic",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "intermediate",
+      "summary": "The study of formal languages, valid deduction and what can be proved from axioms.",
+      "status": "draft"
+    },
+    {
+      "slug": "set-theory",
+      "title": "Set theory",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "intermediate",
+      "summary": "The axiomatic theory of collections, cardinality and infinity that underlies most of mathematics.",
+      "status": "draft"
+    },
+    {
+      "slug": "computability",
+      "title": "Computability theory",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "intermediate",
+      "summary": "Characterizes which problems any algorithm can solve, using Turing machines and related models.",
+      "status": "draft"
+    },
+    {
+      "slug": "godel-incompleteness",
+      "title": "Godel's incompleteness theorems",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "advanced",
+      "summary": "Shows that sufficiently strong consistent formal systems contain true statements they cannot prove.",
+      "status": "draft"
+    },
+    {
+      "slug": "category-theory",
+      "title": "Category theory",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "advanced",
+      "summary": "Organizes mathematics through objects and structure-preserving maps, unifying algebra, topology and logic.",
+      "status": "draft"
+    },
+    {
+      "slug": "topos-theory",
+      "title": "Topos theory",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "research",
+      "summary": "Treats certain categories as generalized universes of sets with their own internal logic.",
+      "status": "draft"
+    },
+    {
+      "slug": "homotopy-type-theory",
+      "title": "Homotopy type theory",
+      "part": "I",
+      "discipline": "Foundations",
+      "difficulty": "research",
+      "summary": "Connects logic and topology by reading types as spaces and proofs as paths.",
+      "status": "draft"
+    },
+    {
+      "slug": "linear-algebra",
+      "title": "Linear algebra",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "introductory",
+      "summary": "Vector spaces, linear maps and matrices; the working language of most applied mathematics.",
+      "status": "draft"
+    },
+    {
+      "slug": "group-theory",
+      "title": "Group theory",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "introductory",
+      "summary": "The algebra of symmetry: sets with an associative operation, identity and inverses.",
+      "status": "draft"
+    },
+    {
+      "slug": "ring-and-field-theory",
+      "title": "Ring and field theory",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "intermediate",
+      "summary": "Studies number-like systems with addition and multiplication, including finite fields.",
+      "status": "draft"
+    },
+    {
+      "slug": "galois-theory",
+      "title": "Galois theory",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "advanced",
+      "summary": "Links field extensions to groups of symmetries, explaining which equations are solvable by radicals.",
+      "status": "draft"
+    },
+    {
+      "slug": "commutative-algebra",
+      "title": "Commutative algebra",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "advanced",
+      "summary": "The theory of commutative rings and ideals; the algebraic basis of algebraic geometry.",
+      "status": "draft"
+    },
+    {
+      "slug": "homological-algebra",
+      "title": "Homological algebra",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "advanced",
+      "summary": "Measures failures of exactness in sequences of algebraic objects using derived functors.",
+      "status": "draft"
+    },
+    {
+      "slug": "lie-theory",
+      "title": "Lie theory",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "advanced",
+      "summary": "Studies continuous symmetry through Lie groups and their linearizations, Lie algebras.",
+      "status": "draft"
+    },
+    {
+      "slug": "representation-theory",
+      "title": "Representation theory",
+      "part": "II",
+      "discipline": "Algebra",
+      "difficulty": "advanced",
+      "summary": "Realizes abstract groups and algebras as linear transformations of vector spaces.",
+      "status": "draft"
+    },
+    {
+      "slug": "number-theory",
+      "title": "Number theory",
+      "part": "II",
+      "discipline": "Number theory",
+      "difficulty": "intermediate",
+      "summary": "The study of integers, primes and arithmetic structures.",
+      "status": "draft"
+    },
+    {
+      "slug": "elliptic-curves",
+      "title": "Elliptic curves",
+      "part": "II",
+      "discipline": "Number theory",
+      "difficulty": "advanced",
+      "summary": "Cubic curves whose points form a group; central to modern arithmetic and cryptography.",
+      "status": "draft"
+    },
+    {
+      "slug": "riemann-zeta-function",
+      "title": "Riemann zeta function",
+      "part": "II",
+      "discipline": "Number theory",
+      "difficulty": "advanced",
+      "summary": "An analytic function whose zeros encode the distribution of prime numbers.",
+      "status": "draft"
+    },
+    {
+      "slug": "langlands-program",
+      "title": "Langlands program",
+      "part": "II",
+      "discipline": "Number theory",
+      "difficulty": "research",
+      "summary": "A web of conjectured dualities between Galois representations and automorphic forms.",
+      "status": "draft"
+    },
+    {
+      "slug": "general-topology",
+      "title": "General topology",
+      "part": "III",
+      "discipline": "Topology",
+      "difficulty": "intermediate",
+      "summary": "Formalizes continuity, compactness and closeness without needing distances.",
+      "status": "draft"
+    },
+    {
+      "slug": "differential-geometry",
+      "title": "Differential geometry",
+      "part": "III",
+      "discipline": "Geometry",
+      "difficulty": "advanced",
+      "summary": "Calculus on curved spaces (manifolds) using tangent bundles and differential forms.",
+      "status": "draft"
+    },
+    {
+      "slug": "riemannian-geometry",
+      "title": "Riemannian geometry",
+      "part": "III",
+      "discipline": "Geometry",
+      "difficulty": "advanced",
+      "summary": "Measures lengths, angles and curvature intrinsically on a manifold.",
+      "status": "draft"
+    },
+    {
+      "slug": "symplectic-geometry",
+      "title": "Symplectic geometry",
+      "part": "III",
+      "discipline": "Geometry",
+      "difficulty": "advanced",
+      "summary": "The geometry of phase space, built on a closed non-degenerate 2-form.",
+      "status": "draft"
+    },
+    {
+      "slug": "algebraic-geometry",
+      "title": "Algebraic geometry",
+      "part": "III",
+      "discipline": "Geometry",
+      "difficulty": "advanced",
+      "summary": "Studies solution sets of polynomial equations as geometric objects.",
+      "status": "draft"
+    },
+    {
+      "slug": "algebraic-topology",
+      "title": "Algebraic topology",
+      "part": "III",
+      "discipline": "Topology",
+      "difficulty": "advanced",
+      "summary": "Assigns algebraic invariants such as homology and homotopy groups to spaces.",
+      "status": "draft"
+    },
+    {
+      "slug": "noncommutative-geometry",
+      "title": "Noncommutative geometry",
+      "part": "III",
+      "discipline": "Geometry",
+      "difficulty": "research",
+      "summary": "Replaces spaces by noncommutative algebras of functions to extend geometric ideas.",
+      "status": "draft"
+    },
+    {
+      "slug": "atiyah-singer-index-theorem",
+      "title": "Atiyah-Singer index theorem",
+      "part": "III",
+      "discipline": "Geometry",
+      "difficulty": "research",
+      "summary": "Equates an analytic count of solutions with a topological invariant of the space.",
+      "status": "draft"
+    },
+    {
+      "slug": "measure-theory",
+      "title": "Measure theory",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "intermediate",
+      "summary": "Rigorous notions of size and integration that underpin analysis and probability.",
+      "status": "draft"
+    },
+    {
+      "slug": "fourier-analysis",
+      "title": "Fourier analysis",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "intermediate",
+      "summary": "Decomposes functions into frequencies and back.",
+      "status": "draft"
+    },
+    {
+      "slug": "time-domain-view",
+      "title": "Time-domain view",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "introductory",
+      "summary": "Describing a signal or system by how it evolves in time; convolution acts here.",
+      "status": "draft"
+    },
+    {
+      "slug": "frequency-domain-view",
+      "title": "Frequency-domain view",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "introductory",
+      "summary": "Describing a signal by its frequency content; convolution becomes multiplication.",
+      "status": "draft"
+    },
+    {
+      "slug": "functional-analysis",
+      "title": "Functional analysis",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "advanced",
+      "summary": "Linear algebra on infinite-dimensional spaces such as Hilbert and Banach spaces.",
+      "status": "draft"
+    },
+    {
+      "slug": "c-star-algebras",
+      "title": "C*-algebras",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "research",
+      "summary": "Norm-closed algebras of operators, the algebraic home of noncommutative spaces.",
+      "status": "draft"
+    },
+    {
+      "slug": "complex-analysis",
+      "title": "Complex analysis",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "intermediate",
+      "summary": "The theory of differentiable functions of a complex variable.",
+      "status": "draft"
+    },
+    {
+      "slug": "differential-equations",
+      "title": "Ordinary differential equations",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "introductory",
+      "summary": "Equations describing deterministic change of a state over time.",
+      "status": "draft"
+    },
+    {
+      "slug": "partial-differential-equations",
+      "title": "Partial differential equations",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "advanced",
+      "summary": "Equations for fields varying in space and time: heat, waves, fluids.",
+      "status": "draft"
+    },
+    {
+      "slug": "calculus-of-variations",
+      "title": "Calculus of variations",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "intermediate",
+      "summary": "Finds functions that minimize or make stationary an integral quantity.",
+      "status": "draft"
+    },
+    {
+      "slug": "optimal-transport",
+      "title": "Optimal transport",
+      "part": "IV",
+      "discipline": "Analysis",
+      "difficulty": "advanced",
+      "summary": "Finds the cheapest way to reshape one distribution into another, defining a distance between distributions.",
+      "status": "draft"
+    },
+    {
+      "slug": "combinatorics",
+      "title": "Combinatorics",
+      "part": "V",
+      "discipline": "Discrete mathematics",
+      "difficulty": "introductory",
+      "summary": "Counting and structuring finite configurations.",
+      "status": "draft"
+    },
+    {
+      "slug": "graph-theory",
+      "title": "Graph theory",
+      "part": "V",
+      "discipline": "Discrete mathematics",
+      "difficulty": "introductory",
+      "summary": "The mathematics of networks made of nodes and edges.",
+      "status": "draft"
+    },
+    {
+      "slug": "coding-theory",
+      "title": "Coding theory",
+      "part": "V",
+      "discipline": "Discrete mathematics",
+      "difficulty": "intermediate",
+      "summary": "Designs codes that detect and correct errors in data transmission and storage.",
+      "status": "draft"
+    },
+    {
+      "slug": "computational-complexity",
+      "title": "Computational complexity",
+      "part": "V",
+      "discipline": "Theoretical computer science",
+      "difficulty": "intermediate",
+      "summary": "Classifies problems by the resources needed to solve them (P, NP and beyond).",
+      "status": "draft"
+    },
+    {
+      "slug": "probability-theory",
+      "title": "Probability theory",
+      "part": "VI",
+      "discipline": "Probability",
+      "difficulty": "intermediate",
+      "summary": "A measure-based framework for randomness and uncertainty.",
+      "status": "draft"
+    },
+    {
+      "slug": "markov-chains",
+      "title": "Markov chains",
+      "part": "VI",
+      "discipline": "Probability",
+      "difficulty": "intermediate",
+      "summary": "Random processes where the next state depends only on the current one.",
+      "status": "draft"
+    },
+    {
+      "slug": "stochastic-calculus",
+      "title": "Stochastic calculus",
+      "part": "VI",
+      "discipline": "Probability",
+      "difficulty": "advanced",
+      "summary": "Calculus for processes driven by noise, such as Brownian motion.",
+      "status": "draft"
+    },
+    {
+      "slug": "random-matrix-theory",
+      "title": "Random matrix theory",
+      "part": "VI",
+      "discipline": "Probability",
+      "difficulty": "advanced",
+      "summary": "Studies eigenvalue behavior of large matrices with random entries.",
+      "status": "draft"
+    },
+    {
+      "slug": "statistical-inference",
+      "title": "Statistical inference",
+      "part": "VI",
+      "discipline": "Statistics",
+      "difficulty": "intermediate",
+      "summary": "Draws conclusions about unknown quantities from noisy data.",
+      "status": "draft"
+    },
+    {
+      "slug": "information-theory",
+      "title": "Information theory",
+      "part": "VI",
+      "discipline": "Information",
+      "difficulty": "intermediate",
+      "summary": "Quantifies uncertainty and the limits of compression and communication through entropy.",
+      "status": "draft"
+    },
+    {
+      "slug": "classical-mechanics",
+      "title": "Classical mechanics",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "intermediate",
+      "summary": "Motion described through action principles and Hamiltonian dynamics.",
+      "status": "draft"
+    },
+    {
+      "slug": "noether-theorem",
+      "title": "Noether's theorem",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "advanced",
+      "summary": "Every continuous symmetry of a physical system corresponds to a conserved quantity.",
+      "status": "draft"
+    },
+    {
+      "slug": "electromagnetism-gauge-theory",
+      "title": "Electromagnetism and gauge theory",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "advanced",
+      "summary": "Maxwell's equations seen as a gauge connection, extended to Yang-Mills theories.",
+      "status": "draft"
+    },
+    {
+      "slug": "general-relativity",
+      "title": "General relativity",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "advanced",
+      "summary": "Gravity as curvature of spacetime governed by Einstein's equations.",
+      "status": "draft"
+    },
+    {
+      "slug": "quantum-mechanics",
+      "title": "Quantum mechanics",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "intermediate",
+      "summary": "Physics of states and observables as vectors and operators on Hilbert space.",
+      "status": "draft"
+    },
+    {
+      "slug": "quantum-field-theory",
+      "title": "Quantum field theory",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "research",
+      "summary": "Quantum theory of fields, combining quantum mechanics with special relativity.",
+      "status": "draft"
+    },
+    {
+      "slug": "statistical-mechanics",
+      "title": "Statistical mechanics",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "advanced",
+      "summary": "Derives macroscopic behavior from probabilistic models of many particles.",
+      "status": "draft"
+    },
+    {
+      "slug": "fluid-dynamics",
+      "title": "Fluid dynamics",
+      "part": "VII",
+      "discipline": "Physics",
+      "difficulty": "advanced",
+      "summary": "Models flows of liquids and gases, centered on the Navier-Stokes equations.",
+      "status": "draft"
+    },
+    {
+      "slug": "convex-optimization",
+      "title": "Convex optimization",
+      "part": "VIII",
+      "discipline": "Optimization",
+      "difficulty": "intermediate",
+      "summary": "Optimization problems with a single global optimum and strong duality theory.",
+      "status": "draft"
+    },
+    {
+      "slug": "numerical-analysis",
+      "title": "Numerical analysis",
+      "part": "VIII",
+      "discipline": "Scientific computing",
+      "difficulty": "intermediate",
+      "summary": "Designs and analyzes algorithms that approximate continuous mathematics on computers.",
+      "status": "draft"
+    },
+    {
+      "slug": "control-theory",
+      "title": "Control theory",
+      "part": "VIII",
+      "discipline": "Engineering",
+      "difficulty": "intermediate",
+      "summary": "Designs feedback so dynamical systems behave stably and as desired.",
+      "status": "draft"
+    },
+    {
+      "slug": "public-key-cryptography",
+      "title": "Public-key cryptography",
+      "part": "VIII",
+      "discipline": "Cryptography",
+      "difficulty": "intermediate",
+      "summary": "Secure communication based on problems that are easy one way and hard to reverse.",
+      "status": "draft"
+    },
+    {
+      "slug": "lattice-based-cryptography",
+      "title": "Lattice-based cryptography",
+      "part": "VIII",
+      "discipline": "Cryptography",
+      "difficulty": "advanced",
+      "summary": "Cryptography built on hard lattice problems, a leading candidate for post-quantum security.",
+      "status": "draft"
+    },
+    {
+      "slug": "machine-learning-theory",
+      "title": "Machine learning theory",
+      "part": "VIII",
+      "discipline": "Machine learning",
+      "difficulty": "intermediate",
+      "summary": "Mathematical foundations of learning from data: generalization, optimization, geometry.",
+      "status": "draft"
+    },
+    {
+      "slug": "game-theory",
+      "title": "Game theory",
+      "part": "VIII",
+      "discipline": "Economics",
+      "difficulty": "intermediate",
+      "summary": "Analyzes strategic interaction and equilibrium among decision makers.",
+      "status": "draft"
+    }
+  ],
+  "domains": [
+    {
+      "slug": "cryptography",
+      "title": "Cryptography",
+      "description": "Secure communication, authentication and privacy."
+    },
+    {
+      "slug": "signal-processing",
+      "title": "Signal processing",
+      "description": "Analyzing, filtering and compressing signals such as audio, images and sensor data."
+    },
+    {
+      "slug": "machine-learning",
+      "title": "Machine learning",
+      "description": "Learning models from data."
+    },
+    {
+      "slug": "control-systems",
+      "title": "Control systems",
+      "description": "Feedback and automation in robotics and engineered systems."
+    },
+    {
+      "slug": "scientific-computing",
+      "title": "Scientific computing",
+      "description": "Simulation and numerical solution of scientific models."
+    },
+    {
+      "slug": "physics-simulation",
+      "title": "Physics simulation",
+      "description": "Simulating fluids, fields and mechanical systems."
+    },
+    {
+      "slug": "quantum-information",
+      "title": "Quantum information",
+      "description": "Quantum computing and quantum communication."
+    },
+    {
+      "slug": "finance",
+      "title": "Finance",
+      "description": "Pricing, risk and modeling of markets."
+    },
+    {
+      "slug": "networks-and-graphs",
+      "title": "Networks and graphs",
+      "description": "Social, communication and infrastructure networks."
+    },
+    {
+      "slug": "error-correction",
+      "title": "Error correction",
+      "description": "Reliable storage and transmission of data."
+    },
+    {
+      "slug": "optimization-and-operations",
+      "title": "Optimization and operations",
+      "description": "Scheduling, logistics and resource allocation."
+    },
+    {
+      "slug": "economics-and-markets",
+      "title": "Economics and markets",
+      "description": "Equilibria, auctions and incentive design."
+    }
+  ],
+  "relations": [
+    {
+      "from": "ring-and-field-theory",
+      "to": "group-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Rings and fields are built from groups: addition forms a group in every ring.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "galois-theory",
+      "to": "ring-and-field-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Galois theory studies field extensions, so it needs fields first.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "galois-theory",
+      "to": "group-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Its central objects are symmetry groups of field extensions.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "commutative-algebra",
+      "to": "ring-and-field-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It extends ring theory to commutative rings, ideals and modules.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "algebraic-geometry",
+      "to": "commutative-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Geometric objects are described through rings of polynomial functions.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "homological-algebra",
+      "to": "ring-and-field-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Derived functors are defined on modules over rings.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "representation-theory",
+      "to": "group-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Representations are actions of groups by linear maps.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "representation-theory",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The target of every representation is a vector space with linear maps.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "lie-theory",
+      "to": "group-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Lie groups are groups equipped with smooth structure.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "lie-theory",
+      "to": "differential-geometry",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Lie groups are manifolds, so calculus on manifolds is needed.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "number-theory",
+      "to": "ring-and-field-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Modern number theory works in rings of integers and number fields.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "elliptic-curves",
+      "to": "number-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Rational points and arithmetic of curves are number-theoretic questions.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "elliptic-curves",
+      "to": "ring-and-field-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Curves are defined over fields, including finite fields used in practice.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "riemann-zeta-function",
+      "to": "complex-analysis",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The zeta function is studied as an analytic function in the complex plane.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "riemann-zeta-function",
+      "to": "number-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Its main meaning is the distribution of primes.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "langlands-program",
+      "to": "galois-theory",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "One side of the program concerns Galois representations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "langlands-program",
+      "to": "representation-theory",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "The other side concerns automorphic representations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "langlands-program",
+      "to": "number-theory",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "The program originated as a unifying theory for arithmetic.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "differential-geometry",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Tangent spaces are vector spaces and everything is linearized locally.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "differential-geometry",
+      "to": "general-topology",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Manifolds are topological spaces with extra structure.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "riemannian-geometry",
+      "to": "differential-geometry",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "A Riemannian metric is a structure added to a smooth manifold.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "symplectic-geometry",
+      "to": "differential-geometry",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Symplectic forms are differential forms on manifolds.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "general-relativity",
+      "to": "riemannian-geometry",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Spacetime is modeled as a curved (pseudo-)Riemannian manifold.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "algebraic-topology",
+      "to": "general-topology",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Invariants are assigned to topological spaces.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "algebraic-topology",
+      "to": "group-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Homotopy and homology groups are the invariants it produces.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "noncommutative-geometry",
+      "to": "c-star-algebras",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Noncommutative spaces are encoded by operator algebras.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "noncommutative-geometry",
+      "to": "differential-geometry",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "It extends differential geometric ideas to algebras.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "atiyah-singer-index-theorem",
+      "to": "differential-geometry",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The theorem is stated for elliptic operators on manifolds.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "atiyah-singer-index-theorem",
+      "to": "partial-differential-equations",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The analytic side counts solutions of elliptic differential equations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "atiyah-singer-index-theorem",
+      "to": "algebraic-topology",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The topological side uses characteristic classes.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "measure-theory",
+      "to": "set-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Measures are defined on collections of subsets of a set.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Fourier series and transforms are changes of basis.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "fourier-analysis",
+      "to": "measure-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Rigorous Fourier theory uses Lebesgue integration.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "frequency-domain-view",
+      "to": "fourier-analysis",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The frequency view is the output of the Fourier transform.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "time-domain-view",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Time-evolving systems are naturally modeled with differential equations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "functional-analysis",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It extends linear algebra to infinite dimensions.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "functional-analysis",
+      "to": "measure-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Key function spaces such as L^p are defined through measures.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "c-star-algebras",
+      "to": "functional-analysis",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "They are special Banach algebras of operators.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "partial-differential-equations",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "PDE methods build on ODE concepts such as existence and stability.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "calculus-of-variations",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Extremals satisfy Euler-Lagrange differential equations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "optimal-transport",
+      "to": "measure-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It operates on probability measures.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "optimal-transport",
+      "to": "convex-optimization",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Kantorovich's formulation is a linear program on measures with duality.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "probability-theory",
+      "to": "measure-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Probability is a measure of total mass one.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "markov-chains",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "They are stochastic processes defined with probability spaces.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "stochastic-calculus",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It integrates against random processes such as Brownian motion.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "stochastic-calculus",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "It generalizes ODEs to equations driven by noise.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "random-matrix-theory",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Matrix entries are random variables.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "random-matrix-theory",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The objects of study are eigenvalues of matrices.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "statistical-inference",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Inference reasons backwards from data using probability models.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "information-theory",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Entropy is defined on probability distributions.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "functional-analysis",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "States and observables live in Hilbert spaces as operators.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "quantum-mechanics",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Superposition and measurement are linear-algebraic.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "quantum-field-theory",
+      "to": "quantum-mechanics",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It is quantum mechanics extended to fields.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "electromagnetism-gauge-theory",
+      "to": "differential-geometry",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Gauge fields are connections on bundles over manifolds.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "classical-mechanics",
+      "to": "calculus-of-variations",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Motion follows from a stationary-action principle.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "classical-mechanics",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Equations of motion are differential equations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "statistical-mechanics",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Macroscopic behavior is derived from probability over microstates.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "statistical-mechanics",
+      "to": "classical-mechanics",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Microscopic dynamics supply the underlying states and energies.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "fluid-dynamics",
+      "to": "partial-differential-equations",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Flow is described by Navier-Stokes and Euler PDEs.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "convex-optimization",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Problems and algorithms are expressed with vectors and matrices.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "numerical-analysis",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Most numerical methods reduce to matrix computations.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "numerical-analysis",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "A major purpose is solving differential equations on computers.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "control-theory",
+      "to": "differential-equations",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Systems are modeled as dynamical systems.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "control-theory",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "State-space design and stability use matrices and eigenvalues.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "machine-learning-theory",
+      "to": "probability-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Generalization bounds rest on probability and concentration.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "machine-learning-theory",
+      "to": "convex-optimization",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Training is an optimization problem.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "machine-learning-theory",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Models and data are manipulated as tensors and matrices.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "game-theory",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Mixed strategies and zero-sum games are analyzed with matrices.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "coding-theory",
+      "to": "ring-and-field-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Good codes are built over finite fields.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "coding-theory",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Linear codes are subspaces of vector spaces.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "graph-theory",
+      "to": "combinatorics",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Graph questions are counting and structure problems on finite sets.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "computability",
+      "to": "mathematical-logic",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Computability grew out of formalizing logical deduction.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "computational-complexity",
+      "to": "computability",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Complexity refines which computable problems are feasible.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "godel-incompleteness",
+      "to": "mathematical-logic",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It is a result about formal proof systems.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "godel-incompleteness",
+      "to": "computability",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The proof uses computable encodings of syntax.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "set-theory",
+      "to": "mathematical-logic",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Set theory is an axiomatic first-order theory.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "category-theory",
+      "to": "mathematical-logic",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Categorical logic connects the two, though basics do not need it.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "topos-theory",
+      "to": "category-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "A topos is a special kind of category.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "homotopy-type-theory",
+      "to": "category-theory",
+      "type": "requires",
+      "rigor": "established",
+      "explanation": "Higher categories supply its semantics.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "homotopy-type-theory",
+      "to": "mathematical-logic",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "It is a type-theoretic foundation for mathematics.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "public-key-cryptography",
+      "to": "number-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Classic schemes rely on arithmetic hardness such as factoring.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "public-key-cryptography",
+      "to": "computational-complexity",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Security rests on problems believed hard to solve efficiently.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "lattice-based-cryptography",
+      "to": "linear-algebra",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Lattices are discrete subgroups of vector spaces.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "lattice-based-cryptography",
+      "to": "computational-complexity",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Security reduces to worst-case hardness of lattice problems.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "noether-theorem",
+      "to": "calculus-of-variations",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "The theorem is derived from invariance of an action functional.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "noether-theorem",
+      "to": "lie-theory",
+      "type": "requires",
+      "rigor": "theorem",
+      "explanation": "Continuous symmetries are described by Lie groups.",
+      "principle": "symmetry_conservation",
+      "status": "draft"
+    },
+    {
+      "from": "category-theory",
+      "to": "group-theory",
+      "type": "generalizes",
+      "rigor": "established",
+      "explanation": "A group is a category with one object where every morphism is invertible.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "topos-theory",
+      "to": "set-theory",
+      "type": "generalizes",
+      "rigor": "established",
+      "explanation": "The category of sets is the basic example of a topos.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "functional-analysis",
+      "to": "linear-algebra",
+      "type": "generalizes",
+      "rigor": "established",
+      "explanation": "It extends vector space methods to infinite-dimensional spaces.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "quantum-field-theory",
+      "to": "quantum-mechanics",
+      "type": "generalizes",
+      "rigor": "established",
+      "explanation": "It treats fields rather than finitely many particles quantum mechanically.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "noncommutative-geometry",
+      "to": "general-topology",
+      "type": "generalizes",
+      "rigor": "established",
+      "explanation": "Commutative cases recover ordinary spaces and their functions.",
+      "principle": "algebra_geometry",
+      "status": "draft"
+    },
+    {
+      "from": "time-domain-view",
+      "to": "frequency-domain-view",
+      "type": "dual_of",
+      "rigor": "theorem",
+      "explanation": "The Fourier transform maps convolution in time to multiplication in frequency, and the reverse.",
+      "principle": "duality_transform",
+      "status": "draft"
+    },
+    {
+      "from": "algebraic-geometry",
+      "to": "commutative-algebra",
+      "type": "dual_of",
+      "rigor": "theorem",
+      "explanation": "Affine schemes correspond contravariantly to commutative rings (Grothendieck).",
+      "principle": "algebra_geometry",
+      "status": "draft"
+    },
+    {
+      "from": "c-star-algebras",
+      "to": "general-topology",
+      "type": "dual_of",
+      "rigor": "theorem",
+      "explanation": "Gelfand-Naimark: commutative C*-algebras correspond to locally compact Hausdorff spaces.",
+      "principle": "algebra_geometry",
+      "status": "draft"
+    },
+    {
+      "from": "galois-theory",
+      "to": "algebraic-topology",
+      "type": "dual_of",
+      "rigor": "established",
+      "explanation": "Galois groups of field extensions mirror fundamental groups of covering spaces.",
+      "principle": "algebra_geometry",
+      "status": "draft"
+    },
+    {
+      "from": "quantum-field-theory",
+      "to": "general-relativity",
+      "type": "dual_of",
+      "rigor": "folklore",
+      "explanation": "AdS/CFT conjectures equivalence of gravity and a non-gravitational field theory; unproven in general.",
+      "principle": "duality_transform",
+      "status": "draft"
+    },
+    {
+      "from": "atiyah-singer-index-theorem",
+      "to": "algebraic-topology",
+      "type": "transforms_into",
+      "rigor": "theorem",
+      "explanation": "Turns a local analytic count of solutions into a global topological invariant.",
+      "principle": "local_global",
+      "status": "draft"
+    },
+    {
+      "from": "markov-chains",
+      "to": "partial-differential-equations",
+      "type": "transforms_into",
+      "rigor": "established",
+      "explanation": "Scaling limits of random walks yield diffusion equations such as the heat equation.",
+      "principle": "determinism_stochasticity",
+      "status": "draft"
+    },
+    {
+      "from": "stochastic-calculus",
+      "to": "partial-differential-equations",
+      "type": "transforms_into",
+      "rigor": "theorem",
+      "explanation": "Feynman-Kac and Fokker-Planck link stochastic processes to deterministic PDEs.",
+      "principle": "determinism_stochasticity",
+      "status": "draft"
+    },
+    {
+      "from": "differential-equations",
+      "to": "frequency-domain-view",
+      "type": "transforms_into",
+      "rigor": "established",
+      "explanation": "Laplace and Fourier transforms turn differential equations into algebraic ones.",
+      "principle": "duality_transform",
+      "status": "draft"
+    },
+    {
+      "from": "random-matrix-theory",
+      "to": "riemann-zeta-function",
+      "type": "analogous_to",
+      "rigor": "folklore",
+      "explanation": "Spacing statistics of zeta zeros match eigenvalue statistics of random matrices (Montgomery-Odlyzko).",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "information-theory",
+      "to": "statistical-mechanics",
+      "type": "analogous_to",
+      "rigor": "analogy",
+      "explanation": "Shannon entropy and Boltzmann-Gibbs entropy share the same functional form.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "homotopy-type-theory",
+      "to": "algebraic-topology",
+      "type": "analogous_to",
+      "rigor": "established",
+      "explanation": "Types behave like spaces and proofs of equality like paths between points.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "elliptic-curves",
+      "to": "public-key-cryptography",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Elliptic curve groups give compact, secure key exchange and signatures.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "number-theory",
+      "to": "public-key-cryptography",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Primes and modular arithmetic underlie RSA and Diffie-Hellman.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "lattice-based-cryptography",
+      "to": "public-key-cryptography",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Provides post-quantum alternatives for encryption and signatures.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "computational-complexity",
+      "to": "public-key-cryptography",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Defines the hardness assumptions on which security is argued.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "information-theory",
+      "to": "coding-theory",
+      "type": "applies_to",
+      "rigor": "theorem",
+      "explanation": "Channel capacity tells coding theory what rates are achievable.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "functional-analysis",
+      "to": "quantum-mechanics",
+      "type": "applies_to",
+      "rigor": "theorem",
+      "explanation": "Spectral theory of operators gives measurement outcomes and dynamics.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "representation-theory",
+      "to": "quantum-mechanics",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Symmetries act on quantum states through representations, classifying particles and spectra.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "symplectic-geometry",
+      "to": "classical-mechanics",
+      "type": "applies_to",
+      "rigor": "theorem",
+      "explanation": "Phase space carries a symplectic structure that governs Hamiltonian dynamics.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "noether-theorem",
+      "to": "classical-mechanics",
+      "type": "applies_to",
+      "rigor": "theorem",
+      "explanation": "Time translation gives energy conservation, rotation gives angular momentum.",
+      "principle": "symmetry_conservation",
+      "status": "draft"
+    },
+    {
+      "from": "noether-theorem",
+      "to": "quantum-field-theory",
+      "type": "applies_to",
+      "rigor": "theorem",
+      "explanation": "Gauge and spacetime symmetries produce conserved currents.",
+      "principle": "symmetry_conservation",
+      "status": "draft"
+    },
+    {
+      "from": "convex-optimization",
+      "to": "machine-learning-theory",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Many training objectives are convex or analyzed with convex tools.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "statistical-inference",
+      "to": "machine-learning-theory",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Learning is statistical estimation under assumptions.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "numerical-analysis",
+      "to": "fluid-dynamics",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Finite volume and spectral methods simulate Navier-Stokes flows.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "optimal-transport",
+      "to": "machine-learning-theory",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Wasserstein distances compare distributions in generative modeling.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "riemannian-geometry",
+      "to": "machine-learning-theory",
+      "type": "applies_to",
+      "rigor": "folklore",
+      "explanation": "Information geometry and manifold optimization use Riemannian ideas.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "graph-theory",
+      "to": "markov-chains",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "A Markov chain can be represented as a directed, weighted state-transition graph; graph structure then reveals communicating classes, reachability and bottlenecks.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "convex-optimization",
+      "to": "control-theory",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Model-predictive control repeatedly solves constrained optimization problems over a finite horizon; convex formulations provide tractable solutions and useful guarantees.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "numerical-analysis",
+      "to": "differential-equations",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Numerical methods such as Runge–Kutta schemes approximate solutions when differential equations cannot be solved in closed form, with stability and error analysis guiding reliable computation.",
+      "principle": null,
+      "status": "draft"
+    },
+    {
+      "from": "algebraic-topology",
+      "to": "coding-theory",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Homological and topological code constructions use chain complexes: cycles and boundaries encode constraints and logical degrees of freedom in families of error-correcting codes.",
+      "principle": "local_global",
+      "status": "draft"
+    },
+    {
+      "from": "statistical-mechanics",
+      "to": "machine-learning-theory",
+      "type": "applies_to",
+      "rigor": "established",
+      "explanation": "Energy-based models and Boltzmann machines borrow statistical-mechanical distributions; partition functions, free energy and phase-transition ideas help analyze learning and model behavior.",
+      "principle": "determinism_stochasticity",
+      "status": "draft"
+    }
+  ],
+  "concept_domains": [
+    {
+      "concept": "frequency-domain-view",
+      "domain": "signal-processing",
+      "usage_note": "Spectral analysis, filtering and compression."
+    },
+    {
+      "concept": "time-domain-view",
+      "domain": "signal-processing",
+      "usage_note": "Convolution and impulse response of filters and systems."
+    },
+    {
+      "concept": "fourier-analysis",
+      "domain": "signal-processing",
+      "usage_note": "Basis of the FFT and most audio and image processing."
+    },
+    {
+      "concept": "linear-algebra",
+      "domain": "machine-learning",
+      "usage_note": "Embeddings, neural network layers and dimensionality reduction."
+    },
+    {
+      "concept": "linear-algebra",
+      "domain": "signal-processing",
+      "usage_note": "Filter banks, transforms and compressed sensing."
+    },
+    {
+      "concept": "elliptic-curves",
+      "domain": "cryptography",
+      "usage_note": "Elliptic curve key exchange and digital signatures."
+    },
+    {
+      "concept": "public-key-cryptography",
+      "domain": "cryptography",
+      "usage_note": "Core of secure web and messaging protocols."
+    },
+    {
+      "concept": "lattice-based-cryptography",
+      "domain": "cryptography",
+      "usage_note": "Post-quantum encryption and signature candidates."
+    },
+    {
+      "concept": "number-theory",
+      "domain": "cryptography",
+      "usage_note": "Prime generation and modular arithmetic."
+    },
+    {
+      "concept": "coding-theory",
+      "domain": "error-correction",
+      "usage_note": "Reed-Solomon and LDPC codes in storage and networks."
+    },
+    {
+      "concept": "information-theory",
+      "domain": "error-correction",
+      "usage_note": "Capacity limits for communication channels."
+    },
+    {
+      "concept": "information-theory",
+      "domain": "machine-learning",
+      "usage_note": "Cross-entropy losses and mutual information objectives."
+    },
+    {
+      "concept": "machine-learning-theory",
+      "domain": "machine-learning",
+      "usage_note": "Generalization guarantees and training analysis."
+    },
+    {
+      "concept": "convex-optimization",
+      "domain": "machine-learning",
+      "usage_note": "Training and regularization of models."
+    },
+    {
+      "concept": "convex-optimization",
+      "domain": "optimization-and-operations",
+      "usage_note": "Scheduling, resource allocation and logistics."
+    },
+    {
+      "concept": "statistical-inference",
+      "domain": "machine-learning",
+      "usage_note": "Estimation, uncertainty and Bayesian methods."
+    },
+    {
+      "concept": "optimal-transport",
+      "domain": "machine-learning",
+      "usage_note": "Comparing and transforming data distributions."
+    },
+    {
+      "concept": "random-matrix-theory",
+      "domain": "machine-learning",
+      "usage_note": "Analysis of large weight and covariance matrices."
+    },
+    {
+      "concept": "control-theory",
+      "domain": "control-systems",
+      "usage_note": "Stability and feedback design for robots and vehicles."
+    },
+    {
+      "concept": "numerical-analysis",
+      "domain": "scientific-computing",
+      "usage_note": "Solvers and error control for simulations."
+    },
+    {
+      "concept": "partial-differential-equations",
+      "domain": "physics-simulation",
+      "usage_note": "Heat, wave and flow simulation."
+    },
+    {
+      "concept": "fluid-dynamics",
+      "domain": "physics-simulation",
+      "usage_note": "Aerodynamics, weather and ocean modeling."
+    },
+    {
+      "concept": "stochastic-calculus",
+      "domain": "finance",
+      "usage_note": "Option pricing and risk models."
+    },
+    {
+      "concept": "game-theory",
+      "domain": "economics-and-markets",
+      "usage_note": "Auctions, mechanism design and equilibria."
+    },
+    {
+      "concept": "graph-theory",
+      "domain": "networks-and-graphs",
+      "usage_note": "Routing, connectivity and network analysis."
+    },
+    {
+      "concept": "markov-chains",
+      "domain": "networks-and-graphs",
+      "usage_note": "Random walks, ranking and diffusion on networks."
+    },
+    {
+      "concept": "quantum-mechanics",
+      "domain": "quantum-information",
+      "usage_note": "Qubits, gates and measurement."
+    }
+  ]
+}
