@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { createRoot } from 'react-dom/client';
 import { Search, ArrowRight, Sparkles, Network, Route, BookOpen, Sun, Moon, SlidersHorizontal, Copy, Check, ChevronRight, ExternalLink, Compass, Layers3 } from 'lucide-react';
 import taxonomy from '../seed/taxonomy.json';
 import './styles.css';
@@ -88,3 +89,5 @@ function RouteView({problem,setProblem,cards,selectConcept}:{problem:string;setP
 function LearnView({goal,setGoal,known,setKnown,learning,selectConcept}:{goal:string;setGoal:(s:string)=>void;known:string[];setKnown:(s:string[])=>void;learning:Concept[];selectConcept:(s:string)=>void}) { return <section className="feature-page"><div className="feature-head"><div><p className="eyebrow">LEARNING PATHS</p><h2>Turn curiosity into a<br/><em>next step.</em></h2><p>Tell Paraloom what you already know and where you want to go. We order the prerequisite graph into a calm, actionable route.</p></div><div className="feature-mark"><BookOpen size={28}/><span>prerequisite-aware<br/><b>your pace</b></span></div></div><div className="learn-form"><label>I ALREADY KNOW<ConceptSelect value={known[0]||'linear-algebra'} onChange={s=>setKnown([s])}/></label><ArrowRight/><label>I WANT TO LEARN<ConceptSelect value={goal} onChange={setGoal}/></label></div><div className="path-card learning-card"><div className="path-top"><span><b>Your route</b> · {learning.length} concepts before {label(goal)}</span><span className="badge muted">ordered by prerequisites</span></div><div className="timeline">{learning.length===0?<div className="empty-state">You have the prerequisites for this goal. Open the concept and start exploring.</div>:learning.slice(0,8).map((c,i)=><button className="timeline-step" key={c.slug} onClick={()=>selectConcept(c.slug)}><span className="step-number">{String(i+1).padStart(2,'0')}</span><span className="step-line"></span><span className="step-content"><strong>{c.title}</strong><small>{c.difficulty} · {c.discipline}</small><em>{c.summary}</em></span><ChevronRight size={17}/></button>)}</div></div></section> }
 
 export default App;
+
+createRoot(document.getElementById('root')!).render(<App />);
